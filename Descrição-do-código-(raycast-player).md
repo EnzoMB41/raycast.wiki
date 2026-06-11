@@ -1,6 +1,5 @@
-# DESCRIÇÃO DO CÓDIGO
 
-## Script do Jogador (raycast)
+# Script do Jogador (raycast)
 
 ---
 
