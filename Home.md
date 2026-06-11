@@ -75,3 +75,12 @@ O jogador perde quando sua vida chega a **0**.
 
 Após a vitória ou derrota, pressione **R** para reiniciar o jogo.
 
+## Sumário
+* Repositório de apoio : https://github.com/alinefbrito/Raycast_Unity
+
+## Repositório
+
+
+
+
+
