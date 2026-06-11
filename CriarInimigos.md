@@ -244,3 +244,15 @@ Isso faz com que novos inimigos apareçam com maior frequência, aumentando o de
 Foi definido um limite mínimo de 0,5 segundos para impedir que a quantidade de inimigos se torne excessiva e prejudique a jogabilidade ou o desempenho do jogo.
 
 Esse sistema garante que o desafio aumente continuamente, incentivando o jogador a permanecer atento durante toda a partida.
+
+## Script de Dados do Inimigo (inimigo.cs)
+
+```
+ public float dano = 1f; //dano do inimigo
+```
+
+### Descrição
+
+Este script é utilizado pelos sistemas de spawn para armazenar informações básicas dos inimigos, como o valor de dano causado ao jogador.
+
+
