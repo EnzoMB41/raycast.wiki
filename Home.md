@@ -74,3 +74,4 @@ O jogador perde quando sua vida chega a **0**.
 ## Reinício
 
 Após a vitória ou derrota, pressione **R** para reiniciar o jogo.
+
