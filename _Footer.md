@@ -2,4 +2,4 @@
 
 **-Enzo Miranda Bezerra**
 
-**-Gustavo Teixeira**
+**-Gustavo Teixeira Marques**
