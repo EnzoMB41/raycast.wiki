@@ -82,5 +82,11 @@ Após a vitória ou derrota, pressione **R** para reiniciar o jogo.
 
 https://github.com/EnzoMB41/raycast
 
+# Criadores
+
+**-Enzo Miranda Bezerra**
+
+**-Gustavo Teixeira Marques**
+
 
 
